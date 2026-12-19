@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #202b45;
+}
+
+/* NAVBAR */
+header {
+    background: #101d38;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+.logo span {
+    color: #56c6e8;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #56c6e8;
+}
+
+.login-btn {
+    background: #56c6e8;
+    color: #101d38;
+    padding: 10px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #101d38, #243e68);
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #56c6e8;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #56c6e8;
+}
+
+.hero h3 {
+    font-size: 23px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.hero-content p:not(.welcome) {
+    line-height: 1,8;
+    color: #dce5f5;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #56c6e8;
+    color: #101d38;
+    padding: 14px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* GENERAL SECTION */
+section:not(.hero) {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #15294b;
+}
+
+section:not(.hero) p {
+    line-height: 1.8;
+    color: #596579;
+}
+
+/* FOOTER */
+footer {
+    background: #101d38;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* REPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+}
+
+/* SKILLS */
+.skills-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.skill {
+    background: #101d38;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    width: 150px;
+    text-align: center;
+}
+
+/* PROJECTS */
+.project-card {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0,0.08);
+}
+
+.project-card h3 {
+    color: #15294b;
+    margin-bottom: 10px;
+}
+
+/* EDUCATION */
+.education-card {
+    background: white;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgb(0,0,0,0.08);
+}
+
+/* LOGIN PAGE */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #101d38, #243e68);
+    padding: 20px;
+}
+
+.login-box {
+    background: white;
+    width: 350px;
+    max-width: 380px;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0,0.2);
+}
+
+.login-box h2{
+    color: #596579;
+    margin-bottom: 25px;
+}
+
+.login-box p {
+    color: #596579;
+    margin-bottom: 25px;
+}
+
+.login-box input {
+    display: block;
+    width: 100px;
+    max-width: 300px;
+    padding: 13px;
+    margin: 0 auto 18px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    outline: none;
+}
+
+.login-box input:focus {
+    border-color: #56c6e8;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background: #56c6e8;
+    color: #101d38;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #35afd3;
+}
+
+
+.login-box a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #243e68;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .login-btn {
+        margin-top: 10px;
+        padding: 10px 20px;
+    }
+
+    .skills-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .login-box {
+        width: 100%;
+    }
+}
+
+.profile-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50px;
+    border: 4px solid #56c6e8;
+    margin-bottom: 25px;
+}
